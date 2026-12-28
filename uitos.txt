@@ -1,0 +1,129 @@
+Terms of Service
+
+Effective Date: 28 December 2026
+Last Updated: 28 December 2026
+
+By inviting, using, or interacting with [Bot Name] ("the Bot"), you agree to the following Terms of Service. If you do not agree with these terms, you must discontinue use of the Bot.
+
+1. Acceptance of Terms
+
+By using the Bot, you confirm that you have read, understood, and agreed to these Terms of Service. These terms apply to all users, servers, and individuals interacting with the Bot.
+
+2. Permitted Use
+
+You may use the Bot for its intended functionality, provided that you:
+
+Comply with Discord's Terms of Service and Community Guidelines.
+
+Do not use the Bot for unlawful, malicious, or abusive purposes.
+
+Do not attempt to exploit, disrupt, damage, or interfere with the Bot.
+
+Do not attempt to bypass the Bot's security systems, restrictions, or moderation mechanisms.
+
+Do not use the Bot to facilitate harassment, discrimination, threats, or other harmful behaviour.
+
+3. Prohibited Activities
+
+The following activities are strictly prohibited:
+
+Exploiting bugs, vulnerabilities, or unintended functionality.
+
+Attempting to reverse-engineer, copy, or redistribute the Bot without permission.
+
+Using the Bot to spam, raid, harass, or disrupt Discord communities.
+
+Circumventing moderation systems or deliberately abusing automated features.
+
+Using the Bot in violation of applicable laws or regulations.
+
+Violations may result in restricted access or a permanent ban from using the Bot.
+
+4. Data Collection and Privacy
+
+The Bot may collect and process certain information necessary for its operation, including:
+
+Discord user IDs.
+
+Discord server IDs.
+
+Usernames and relevant server information.
+
+Command usage and interaction records.
+
+Moderation records and configuration settings.
+
+Information is collected only as necessary to provide, maintain, and improve the Bot's functionality.
+
+The Bot's developers will not intentionally sell personal information to third parties.
+
+For further information regarding data handling, retention, and deletion, please refer to the Bot's Privacy Policy.
+
+5. Availability and Reliability
+
+The Bot is provided on an "as is" and "as available" basis.
+
+We do not guarantee uninterrupted availability, error-free operation, or compatibility with all Discord servers and configurations.
+
+We reserve the right to:
+
+Temporarily disable the Bot for maintenance.
+
+Modify or discontinue features.
+
+Restrict access during technical issues.
+
+Shut down the Bot at any time, with or without prior notice.
+
+6. Moderation and Enforcement
+
+The Bot may provide automated moderation, filtering, logging, and enforcement functionality.
+
+Automated systems may occasionally produce inaccurate results. Server administrators remain responsible for reviewing moderation configurations and ensuring that enforcement decisions are appropriate.
+
+We are not responsible for moderation decisions made by individual server administrators through the Bot.
+
+7. Limitation of Liability
+
+To the fullest extent permitted by applicable law, the developers shall not be held liable for:
+
+Data loss or service interruptions.
+
+Incorrect automated moderation decisions.
+
+Damages resulting from misuse of the Bot.
+
+Actions taken by Discord or other third-party services.
+
+Any indirect or consequential damages arising from the use of the Bot.
+
+Nothing in these terms excludes or limits liability where doing so would be unlawful.
+
+8. Termination
+
+We reserve the right to restrict, suspend, or permanently terminate access to the Bot for users or servers that violate these Terms of Service.
+
+You may discontinue use of the Bot at any time by removing it from your Discord server or ceasing interaction with it.
+
+9. Changes to These Terms
+
+We reserve the right to update or modify these Terms of Service when necessary.
+
+Continued use of the Bot following the publication of updated terms constitutes acceptance of the revised terms, to the extent permitted by applicable law.
+
+Significant changes may be announced through the Bot's official support server or other designated communication channels.
+
+10. Third-Party Services
+
+The Bot operates through Discord and may rely on third-party services or infrastructure.
+
+We are not responsible for outages, policy changes, or disruptions caused by third-party providers.
+
+Your use of Discord remains subject to Discord's own Terms of Service and policies.
+
+11. Contact and Support
+
+For questions, concerns, or requests relating to these Terms of Service, you may contact the development team through:
+
+Support Server: [Discord Invite Link]
+Contact: [Developer Contact Information]
